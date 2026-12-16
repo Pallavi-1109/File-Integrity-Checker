@@ -1,0 +1,7 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+sample.txt
+baseline_hash.txt
