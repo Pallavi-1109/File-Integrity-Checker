@@ -34,4 +34,5 @@ A beginner-friendly cybersecurity project that uses SHA-256 hashing to detect un
 - Detecting unauthorized file modifications.
 
 ## Author
-Cybersecurity Beginner Project
+Adimulum Pallavi
+
